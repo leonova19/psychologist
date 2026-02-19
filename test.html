@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Тест - Психолог</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@400;500;600&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="index.css" />
+  <link rel="stylesheet" href="test.css" />
+  <script src="script.js"></script>
+</head>
+<body class="subpage-bg">
+  <main class="page">
+    <header class="top-nav">
+      <div class="lang-switcher">
+        <button class="lang-btn active" data-lang="ru">RU</button>
+        <button class="lang-btn" data-lang="et">ET</button>
+      </div>
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link" data-translate="navHome">Главная</a>
+        <a href="test.html" class="nav-link" data-translate="navTest">Тест</a>
+        <a href="who.html" class="nav-link" data-translate="navWho">Услуги</a>
+        <a href="about.html" class="nav-link" data-translate="navAbout">Обо мне</a>
+      </nav>
+    </header>
+
+    <section class="test-intro">
+      <h1 class="test-title" data-translate="testTitle">Тест: «Уровень тревоги и эмоционального состояния»</h1>
+      <p class="test-subtitle" data-translate="testSubtitle">Определите своё текущее эмоциональное состояние</p>
+      <p class="test-note" data-translate="testNote">Результаты теста вы увидите в конце. Ответы конфиденциальны и не сохраняются.</p>
+      <button type="button" class="btn-primary btn-start-test" data-translate="btnStartTest">Начать тест</button>
+    </section>
+
+    <footer class="footer">
+      <p class="footer-text" data-translate="footer">© 2026 Катерина все права защищены</p>
+    </footer>
+  </main>
+
+  <!-- Модальное окно теста -->
+  <div class="test-modal" id="testModal" aria-hidden="true">
+    <div class="test-modal-backdrop"></div>
+    <div class="test-modal-box">
+      <!-- Экран: инструкция -->
+      <div class="test-screen test-instruction" id="screenInstruction">
+        <h2 class="test-modal-title" data-translate="testModalTitle">Каждый вопрос оценивается по шкале:</h2>
+        <ul class="test-scale-list">
+          <li><strong>0</strong> — <span data-translate="scale0">Никогда</span></li>
+          <li><strong>1</strong> — <span data-translate="scale1">Редко</span></li>
+          <li><strong>2</strong> — <span data-translate="scale2">Иногда</span></li>
+          <li><strong>3</strong> — <span data-translate="scale3">Часто</span></li>
+          <li><strong>4</strong> — <span data-translate="scale4">Почти постоянно</span></li>
+        </ul>
+        <button type="button" class="btn-primary btn-modal-start" data-translate="btnModalStart">Начать</button>
+      </div>
+
+      <!-- Экран: вопрос -->
+      <div class="test-screen test-question hidden" id="screenQuestion">
+        <p class="test-question-progress" id="questionProgress">Вопрос 1 из 10</p>
+        <h2 class="test-question-text" id="questionText"></h2>
+        <div class="test-options" id="questionOptions"></div>
+        <button type="button" class="btn-primary btn-next hidden" id="btnNext" data-translate="btnNext">Далее</button>
+      </div>
+
+      <!-- Экран: результаты -->
+      <div class="test-screen test-results hidden" id="screenResults">
+        <h2 class="test-results-title"><span data-translate="resultsTitlePrefix">Ваши баллы:</span> <span id="totalScore">0</span></h2>
+        <div class="test-results-block" id="resultsBlock"></div>
+        <button type="button" class="btn-primary btn-close-results" data-translate="btnCloseResults">Закрыть</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="test.js"></script>
+</body>
+</html>

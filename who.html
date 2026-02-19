@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Услуги - Психолог</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@400;500;600&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="index.css" />
+  <link rel="stylesheet" href="who.css" />
+  <script src="script.js"></script>
+</head>
+<body class="subpage-bg">
+  <main class="page">
+    <header class="top-nav">
+      <div class="lang-switcher">
+        <button class="lang-btn active" data-lang="ru">RU</button>
+        <button class="lang-btn" data-lang="et">ET</button>
+      </div>
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link" data-translate="navHome">Главная</a>
+        <a href="test.html" class="nav-link" data-translate="navTest">Тест</a>
+        <a href="who.html" class="nav-link" data-translate="navWho">Услуги</a>
+        <a href="about.html" class="nav-link" data-translate="navAbout">Обо мне</a>
+      </nav>
+    </header>
+
+    <section class="services-section">
+      
+      
+      <!-- Табы -->
+      <div class="services-tabs">
+        <button class="services-tab active" data-tab="formats" data-translate="tabFormats">Форматы работы</button>
+        <button class="services-tab" data-tab="process" data-translate="tabProcess">Как проходит работа</button>
+        <button class="services-tab" data-tab="who" data-translate="tabWho">Для кого подойдет</button>
+      </div>
+
+      <!-- Контент табов -->
+      <div class="services-content">
+        <!-- Таб 1: Форматы работы -->
+        <div class="services-tab-content active" id="tabFormats">
+          <div class="services-cards">
+            <!-- Карточка 1 -->
+            <div class="service-card">
+              <div class="service-card-emoji">🌿</div>
+              <h3 class="service-card-title" data-translate="format1Title">Индивидуальная консультация</h3>
+              <ul class="service-card-list">
+                <li data-translate="format1Item1">60 минут</li>
+                <li data-translate="format1Item2">Онлайн (Zoom / Google Meet)</li>
+                <li data-translate="format1Item3">Разбор конкретного запроса</li>
+                <li data-translate="format1Item4">Поддержка и рекомендации</li>
+              </ul>
+              <p class="service-card-price" data-translate="format1Price">Цена: 60€</p>
+              <a href="mailto:katerina@example.com" class="btn-primary service-card-btn" data-translate="btnBook">Записаться</a>
+            </div>
+
+            <!-- Карточка 2 -->
+            <div class="service-card">
+              <div class="service-card-emoji">🌸</div>
+              <h3 class="service-card-title" data-translate="format2Title">Долгосрочная терапия</h3>
+              <ul class="service-card-list">
+                <li data-translate="format2Item1">Регулярные встречи (1 раз в неделю)</li>
+                <li data-translate="format2Item2">Работа с тревожностью</li>
+                <li data-translate="format2Item3">Работа с самооценкой</li>
+                <li data-translate="format2Item4">Поддержка в кризисных периодах</li>
+              </ul>
+              <p class="service-card-price" data-translate="format2Price">Цена: по договорённости</p>
+              <a href="mailto:katerina@example.com" class="btn-primary service-card-btn" data-translate="btnBook">Записаться</a>
+            </div>
+
+            <!-- Карточка 3 -->
+            <div class="service-card">
+              <div class="service-card-emoji">🌼</div>
+              <h3 class="service-card-title" data-translate="format3Title">Экспресс-сессия</h3>
+              <ul class="service-card-list">
+                <li data-translate="format3Item1">30 минут</li>
+                <li data-translate="format3Item2">Быстрая помощь в сложной ситуации</li>
+                <li data-translate="format3Item3">Подходит для первого знакомства</li>
+              </ul>
+              <p class="service-card-price" data-translate="format3Price">Цена: 40€</p>
+              <a href="mailto:katerina@example.com" class="btn-primary service-card-btn" data-translate="btnBook">Записаться</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Таб 2: Как проходит работа -->
+        <div class="services-tab-content" id="tabProcess">
+          <div class="process-cards">
+            <div class="process-card">
+              <div class="process-card-number">1</div>
+              <h3 class="process-card-title" data-translate="process1Title">Запись и выбор формата</h3>
+              <p class="process-card-text" data-translate="process1Text">Вы пишете мне, и мы подбираем удобную дату и время встречи. Вы выбираете формат — онлайн или очно, а также длительность сессии.</p>
+            </div>
+            <div class="process-card">
+              <div class="process-card-number">2</div>
+              <h3 class="process-card-title" data-translate="process2Title">Первая встреча</h3>
+              <p class="process-card-text" data-translate="process2Text">Во время консультации мы подробно обсуждаем ваш запрос и текущее состояние. Я внимательно выслушиваю и помогаю сформулировать направление работы.</p>
+            </div>
+            <div class="process-card">
+              <div class="process-card-number">3</div>
+              <h3 class="process-card-title" data-translate="process3Title">Дальнейший план</h3>
+              <p class="process-card-text" data-translate="process3Text">При необходимости мы планируем регулярные встречи и выстраиваем комфортный формат взаимодействия.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Таб 3: Для кого подойдет -->
+        <div class="services-tab-content" id="tabWho">
+          <h3 class="who-section-title" data-translate="whoCardTitle">Вам подойдет, если вы:</h3>
+          <div class="who-cards">
+            <div class="who-card-mini">
+              <p class="who-card-text" data-translate="whoItem1">чувствуете тревожность</p>
+            </div>
+            <div class="who-card-mini">
+              <p class="who-card-text" data-translate="whoItem2">переживаете внутренний кризис</p>
+            </div>
+            <div class="who-card-mini">
+              <p class="who-card-text" data-translate="whoItem3">хотите повысить самооценку</p>
+            </div>
+            <div class="who-card-mini">
+              <p class="who-card-text" data-translate="whoItem4">устали справляться в одиночку</p>
+            </div>
+            <div class="who-card-mini">
+              <p class="who-card-text" data-translate="whoItem5">ищете поддержку в сложный период</p>
+            </div>
+            <div class="who-card-mini">
+              <p class="who-card-text" data-translate="whoItem6">хотите лучше понимать себя и свои эмоции</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p class="footer-text" data-translate="footer">© 2026 Катерина все права защищены</p>
+    </footer>
+  </main>
+
+  <script src="who.js"></script>
+</body>
+</html>

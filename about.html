@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Обо мне - Психолог</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@400;500;600&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="index.css" />
+  <link rel="stylesheet" href="about.css" />
+  <script src="script.js"></script>
+</head>
+<body class="subpage-bg">
+  <main class="page">
+    <header class="top-nav">
+      <div class="lang-switcher">
+        <button class="lang-btn active" data-lang="ru">RU</button>
+        <button class="lang-btn" data-lang="et">ET</button>
+      </div>
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link" data-translate="navHome">Главная</a>
+        <a href="test.html" class="nav-link" data-translate="navTest">Тест</a>
+        <a href="who.html" class="nav-link" data-translate="navWho">Услуги</a>
+        <a href="about.html" class="nav-link" data-translate="navAbout">Обо мне</a>
+      </nav>
+    </header>
+
+    <section class="about-section">
+      
+      <div class="about-content">
+        <div class="about-image-wrapper">
+          <img src="katerina.png" alt="Катерина" class="about-image" />
+        </div>
+
+        <div class="about-right">
+          <div class="about-text-block">
+            <p class="about-text" data-translate="aboutText">Меня зовут Катерина, я практикующий психолог с опытом работы более 5 лет. Специализируюсь на работе с тревожностью, самооценкой и внутренними кризисами. Создаю безопасное пространство, где вы можете быть собой. Помогаю лучше понимать себя и находить внутренние ресурсы. Если вы ищете поддержку — буду рада познакомиться.</p>
+          </div>
+          
+          <div class="about-contacts">
+            <h2 class="contacts-title" data-translate="contactsTitle">Контакты</h2>
+            <div class="contacts-list">
+              <div class="contact-item">
+                <span class="contact-label" data-translate="contactEmail">Email</span>
+                <a href="mailto:katerina@example.com" class="contact-value" data-translate="contactEmailValue">katerina@example.com</a>
+              </div>
+              <div class="contact-item">
+                <span class="contact-label" data-translate="contactPhone">Телефон</span>
+                <a href="tel:+37212345678" class="contact-value" data-translate="contactPhoneValue">+372 1234 5678</a>
+              </div>
+              <div class="contact-item">
+                <span class="contact-label" data-translate="contactLocation">Место работы</span>
+                <span class="contact-value" data-translate="contactLocationValue">Таллинн, Эстония</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p class="footer-text" data-translate="footer">© 2026 Катерина все права защищены</p>
+    </footer>
+  </main>
+</body>
+</html>
